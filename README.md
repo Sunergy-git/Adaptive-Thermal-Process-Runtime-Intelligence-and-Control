@@ -4,6 +4,13 @@ Research-oriented reference architecture for physics-informed operational state 
 ### Research Context
  
 This repository documents a research-oriented architecture and its first validated instantiation.
+## Overview
+
+Industrial thermal process systems frequently operate under incomplete observability, where operationally significant internal process conditions cannot be measured directly using practical instrumentation.
+
+ATPRIC documents a research-oriented reference architecture for physics-informed operational state estimation and supervisory advisory systems under these practical instrumentation constraints.
+
+The framework is demonstrated through AGCS (Adaptive Gasification Control System), a reduced-order implementation targeting downdraft biomass gasification.
 
 The central research problem is:
  
